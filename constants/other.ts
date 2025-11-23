@@ -1,0 +1,1 @@
+export const COLORS = ['primary', 'dark', 'secondary', 'success', 'warning', 'danger', 'info'];
